@@ -28,7 +28,7 @@ import serial
 import time
 
 # ============== AYARLAR ==============
-ARDUINO_PORT = 'COM9'    # Linux: /dev/ttyUSB0 veya /dev/ttyACM0
+ARDUINO_PORT = 'ttyUSB0'    # Linux: /dev/ttyUSB0 veya /dev/ttyACM0
                                   # Windows: COM3, COM4 vb.
 BAUD_RATE = 9600
 MODEL_PATH = 'model_unquant.tflite'
